@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140">
+  <defs>
+    <linearGradient id="ice" x2=".85" y2=".8"><stop stop-color="#fafcf3"/><stop offset=".5" stop-color="#d5ecf0"/><stop offset="1" stop-color="#8ebacd"/></linearGradient>
+    <g id="barb" fill="none" stroke="url(#ice)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m0 0 18-13m-14 10 1-5m3 3 1-6m2 3 2-5m-6 9 6-1m-1-3 6-1" stroke-width="1"/>
+    </g>
+    <g id="fern">
+      <path d="M0 0Q32-2 86 0" fill="none" stroke="#d6ebed" stroke-width="1.5"/>
+      <use href="#barb" transform="translate(2 0) scale(1.6)"/>
+      <use href="#barb" transform="translate(5 0) scale(1.5 -1.5)"/>
+      <use href="#barb" transform="translate(14 -1) scale(1.45)"/>
+      <use href="#barb" transform="translate(17 -1) scale(1.35 -1.35)"/>
+      <use href="#barb" transform="translate(26 -1) scale(1.2)"/>
+      <use href="#barb" transform="translate(31 -1) scale(1.15 -1.15)"/>
+      <use href="#barb" transform="translate(39 -1)"/>
+      <use href="#barb" transform="translate(44 -1) scale(.93 -.93)"/>
+      <use href="#barb" transform="translate(51 -1) scale(.8)"/>
+      <use href="#barb" transform="translate(56 -1) scale(.7 -.7)"/>
+      <use href="#barb" transform="translate(64 0) scale(.55)"/>
+      <use href="#barb" transform="translate(69 0) scale(.45 -.45)"/>
+      <path d="m75 0 7-4m-4 4 6 2" fill="none" stroke="#e8f5ef" stroke-width=".9"/>
+    </g>
+    <path id="ray" d="M0 0v-11m0 4-3-3m3 5 4-4" fill="none" stroke="#e2f5fa" stroke-width="1.1"/>
+    <g id="flake"><use href="#ray"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(300)"/></g>
+  </defs>
+  <use href="#fern" transform="translate(1 3) rotate(8) scale(1.45 .9)"/>
+  <use href="#fern" transform="translate(4 3) rotate(83) scale(1.32 .88)"/>
+  <use href="#fern" transform="translate(3 2) rotate(44) scale(.95 .8)"/>
+  <use href="#fern" transform="translate(34 7) rotate(28) scale(.66 .55)"/>
+  <use href="#fern" transform="translate(9 51) rotate(64) scale(.55 .46)"/>
+  <use href="#flake" transform="translate(68 48) scale(.6)"/><use href="#flake" transform="translate(103 23) scale(.42)"/><use href="#flake" transform="translate(28 92) scale(.47)"/>
+  <g fill="#e5f2ef"><circle cx="56" cy="64" r="1"/><circle cx="80" cy="33" r="1.3"/><circle cx="33" cy="78" r=".9"/><circle cx="48" cy="93" r=".8"/></g>
+</svg>
